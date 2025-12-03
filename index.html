@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deepu Kumar - Data Scientist & ML Engineer</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; background: #f5f7fa; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+nav { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 1rem 0; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+nav .container { display: flex; justify-content: space-between; align-items: center; }
+nav .logo { color: white; font-size: 1.5rem; font-weight: bold; }
+nav ul { list-style: none; display: flex; gap: 2rem; }
+nav a { color: white; text-decoration: none; transition: opacity 0.3s; cursor: pointer; font-weight: 500; }
+nav a:hover { opacity: 0.8; }
+section { min-height: 100vh; padding: 4rem 0; display: none; }
+section.active { display: block; animation: fadeIn 0.5s; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+#home { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; display: flex; align-items: center; justify-content: center; padding: 8rem 0; }
+.hero-content { text-align: center; }
+.hero-content h1 { font-size: 3.5rem; margin-bottom: 1rem; animation: slideDown 0.8s; font-weight: 700; }
+.hero-content p { font-size: 1.3rem; margin-bottom: 2rem; opacity: 0.9; }
+@keyframes slideDown { from { opacity: 0; transform: translateY(-30px); } to { opacity: 1; transform: translateY(0); } }
+h2 { font-size: 2.5rem; margin-bottom: 2rem; color: #333; border-bottom: 3px solid #667eea; padding-bottom: 1rem; display: inline-block; }
+</style>
+</head>
+<body>
+<nav>
+<div class="container">
+<div class="logo">DK</div>
+<ul>
+<li><a onclick="showSection('home')">Home</a></li>
+<li><a onclick="showSection('experience')">Experience</a></li>
+<li><a onclick="showSection('projects')">Projects</a></li>
+<li><a onclick="showSection('resume')">Resume</a></li>
+<li><a onclick="showSection('contact')">Contact</a></li>
+</ul>
+</div>
+</nav>
+
+<section id="home" class="active">
+<div class="container">
+<div class="hero-content">
+<h1>Deepu Kumar</h1>
+<p>Data Scientist | ML Engineer | AI Solutions Architect</p>
+<p style="font-size: 1.1rem; opacity: 0.95;">Building Production-Grade ML Systems</p>
+<button class="cta-btn" onclick="showSection('projects')">View My Work</button>
+</div>
+</div>
+</section>
+
+<section id="experience">
+<div class="container">
+<h2>Experience</h2>
+<div class="experience-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem;">
+<div class="exp-card" style="background: white; padding: 2rem; border-radius: 10px; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+<h3 style="color: #667eea;">Freelance - Data Specialist</h3>
+<p style="font-weight: bold; color: #764ba2; margin-top: 0.5rem;">Outlier AI & Innodata</p>
+<p style="color: #999; font-size: 0.9rem;">Jun 2024 - Present</p>
+<p><strong>XGBoost Pipeline:</strong> R²=0.87, 40% MAE reduction</p>
+<p><strong>MLOps:</strong> MLflow, 55% latency reduction via ONNX</p>
+<p><strong>RAG System:</strong> 78% accuracy improvement</p>
+<p><strong>LLM Fine-tuning:</strong> Llama-3.2 3B with Unsloth</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<div class="container">
+<h2>Featured Projects</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2rem; margin-top: 2rem;">
+<div style="background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+<div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 1.5rem;">
+<h3>Movie Recommender System</h3>
+<p style="opacity: 0.9; font-size: 0.9rem;">AI-powered collaborative filtering</p>
+</div>
+<div style="padding: 1.5rem;">
+<p>Advanced recommendation engine using collaborative filtering algorithms</p>
+<a href="https://github.com/Deepuhemant/Movie_Recommender_system" style="display: inline-block; background: #667eea; color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none; font-weight: bold; transition: background 0.3s; margin-top: 1rem;">View on GitHub</a>
+</div>
+</div>
+<div style="background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+<div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 1.5rem;">
+<h3>RAG Systems with OCR</h3>
+<p style="opacity: 0.9; font-size: 0.9rem;">High-performance semantic search</p>
+</div>
+<div style="padding: 1.5rem;">
+<p>Combining OCR and LangChain for intelligent document retrieval and analysis</p>
+<a href="https://github.com/Deepuhemant/RAG_Systems_with_OCR" style="display: inline-block; background: #667eea; color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none; font-weight: bold; transition: background 0.3s; margin-top: 1rem;">View on GitHub</a>
+</div>
+</div>
+<div style="background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+<div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 1.5rem;">
+<h3>ML Pipeline - Wine Quality</h3>
+<p style="opacity: 0.9; font-size: 0.9rem;">End-to-end production pipeline</p>
+</div>
+<div style="padding: 1.5rem;">
+<p>MLflow tracking, Flask deployment, and comprehensive model versioning</p>
+<a href="https://github.com/Deepuhemant/DataScience_Complete_ML_Pipeline" style="display: inline-block; background: #667eea; color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none; font-weight: bold; transition: background 0.3s; margin-top: 1rem;">View on GitHub</a>
+</div>
+</div>
+<div style="background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+<div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 1.5rem;">
+<h3>Gurgaon Property Predictor</h3>
+<p style="opacity: 0.9; font-size: 0.9rem;">Real estate price prediction</p>
+</div>
+<div style="padding: 1.5rem;">
+<p>Streamlit web app with AWS deployment for real-time property valuation</p>
+<a href="https://github.com/Deepuhemant/Gurgaon_property_price_prediction" style="display: inline-block; background: #667eea; color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none; font-weight: bold; transition: background 0.3s; margin-top: 1rem;">View on GitHub</a>
+</div>
+</div>
+<div style="background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+<div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 1.5rem;">
+<h3>Chatbot MCP RAG LangGraph</h3>
+<p style="opacity: 0.9; font-size: 0.9rem;">Multi-agent orchestration</p>
+</div>
+<div style="padding: 1.5rem;">
+<p>Intelligent chatbot with advanced workflow automation and RAG capabilities</p>
+<a href="https://github.com/Deepuhemant/Chatbot_MCP_RAG_Langgraph" style="display: inline-block; background: #667eea; color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none; font-weight: bold; transition: background 0.3s; margin-top: 1rem;">View on GitHub</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="resume">
+<div class="container">
+<h2>Resume</h2>
+<div style="background: white; padding: 2rem; border-radius: 10px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); text-align: center;">
+<p>Download my detailed resume crafted with RenderCV:</p>
+<a href="https://www.overleaf.com/project/68032c1242c4ea4eec84e685" style="display: inline-block; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 15px 40px; border-radius: 50px; text-decoration: none; font-weight: bold; font-size: 1.1rem; margin-top: 1rem; transition: transform 0.3s, box-shadow 0.3s;">View Resume on Overleaf</a>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+<h2>Get In Touch</h2>
+<div style="background: white; padding: 3rem; border-radius: 10px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); max-width: 600px; margin: 2rem auto;">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; margin-top: 2rem;">
+<div style="text-align: center; padding: 1.5rem; background: #f8f9ff; border-radius: 10px;">
+<div style="font-size: 2rem; margin-bottom: 1rem;">📧</div>
+<p style="margin: 0.5rem 0;">Email</p>
+<a href="mailto:deepuhemant18@gmail.com" style="color: #667eea; text-decoration: none; font-weight: bold;">deepuhemant18@gmail.com</a>
+</div>
+<div style="text-align: center; padding: 1.5rem; background: #f8f9ff; border-radius: 10px;">
+<div style="font-size: 2rem; margin-bottom: 1rem;">📞</div>
+<p style="margin: 0.5rem 0;">Phone</p>
+<a href="tel:+919097476835" style="color: #667eea; text-decoration: none; font-weight: bold;">+91-9097476835</a>
+</div>
+<div style="text-align: center; padding: 1.5rem; background: #f8f9ff; border-radius: 10px;">
+<div style="font-size: 2rem; margin-bottom: 1rem;">💼</div>
+<p style="margin: 0.5rem 0;">LinkedIn</p>
+<a href="https://linkedin.com/in/deepu-kumar-45884220b" style="color: #667eea; text-decoration: none; font-weight: bold;">My Profile</a>
+</div>
+<div style="text-align: center; padding: 1.5rem; background: #f8f9ff; border-radius: 10px;">
+<div style="font-size: 2rem; margin-bottom: 1rem;">🐙</div>
+<p style="margin: 0.5rem 0;">GitHub</p>
+<a href="https://github.com/Deepuhemant" style="color: #667eea; text-decoration: none; font-weight: bold;">@Deepuhemant</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<footer style="background: #333; color: white; text-align: center; padding: 2rem 0; margin-top: 3rem;">
+<div class="container">
+<p>&copy; 2025 Deepu Kumar. All rights reserved. | Crafted with Data Science & AI</p>
+</div>
+</footer>
+
+<script>
+function showSection(sectionId) {
+  const sections = document.querySelectorAll('section');
+  sections.forEach(section => section.classList.remove('active'));
+  document.getElementById(sectionId).classList.add('active');
+  window.scrollTo(0, 0);
+}
+</script>
+</body>
+</html>
